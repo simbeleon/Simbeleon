@@ -44,7 +44,7 @@ Currently exploring the intersection of **Operations Management**, **AI integrat
 | Branch Manager | Itek | 2012 – 2014 |
 
 **Key metrics:**
-- 📈 Warranty acceptance rate: **63% → 88%**
+- 📈 Warranty acceptance rate: **36% → 88%**
 - 📋 Claims managed: **±1,660** (value: ±€1.25M)
 - 📄 Maintenance contracts: **±150** active contracts
 
